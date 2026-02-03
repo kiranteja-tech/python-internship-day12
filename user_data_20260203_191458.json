@@ -1,0 +1,66 @@
+{
+    "results": [
+        {
+            "gender": "female",
+            "name": {
+                "title": "Miss",
+                "first": "Olga",
+                "last": "Benavides"
+            },
+            "location": {
+                "street": {
+                    "number": 7903,
+                    "name": "Retorno Croacia"
+                },
+                "city": "Chapala",
+                "state": "Tamaulipas",
+                "country": "Mexico",
+                "postcode": 14695,
+                "coordinates": {
+                    "latitude": "27.1183",
+                    "longitude": "107.0051"
+                },
+                "timezone": {
+                    "offset": "-5:00",
+                    "description": "Eastern Time (US & Canada), Bogota, Lima"
+                }
+            },
+            "email": "olga.benavides@example.com",
+            "login": {
+                "uuid": "c103ce2d-029b-4af3-aa3c-2a8fbe81718c",
+                "username": "silvercat684",
+                "password": "chainsaw",
+                "salt": "iKRP7pyP",
+                "md5": "184dc59b634fd112bb0a7e2df76334ff",
+                "sha1": "f1ce9e4a442e2812689a20a9b219eab2e8fd5a4b",
+                "sha256": "03d7ad781c11d1a55d120fe178556257c1099496a25d52c0ecb11e0f8fe300bc"
+            },
+            "dob": {
+                "date": "1974-11-06T00:33:32.460Z",
+                "age": 51
+            },
+            "registered": {
+                "date": "2021-08-13T22:19:57.785Z",
+                "age": 4
+            },
+            "phone": "(685) 141 5865",
+            "cell": "(641) 642 8854",
+            "id": {
+                "name": "NSS",
+                "value": "78 65 94 3181 9"
+            },
+            "picture": {
+                "large": "https://randomuser.me/api/portraits/women/72.jpg",
+                "medium": "https://randomuser.me/api/portraits/med/women/72.jpg",
+                "thumbnail": "https://randomuser.me/api/portraits/thumb/women/72.jpg"
+            },
+            "nat": "MX"
+        }
+    ],
+    "info": {
+        "seed": "609ce4b80e6018b9",
+        "results": 1,
+        "page": 1,
+        "version": "1.4"
+    }
+}
